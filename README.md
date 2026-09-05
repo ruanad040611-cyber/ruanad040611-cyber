@@ -1,16 +1,49 @@
-## Hi there 👋
+`Print("Ruan Almeida Duarte")`
 
-<!--
-**ruanad040611-cyber/ruanad040611-cyber** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Desenvolvedor em formação** apaixonado por programação, tecnologia e criação de projetos.
 
-Here are some ideas to get you started:
+Atualmente estou focado em **Python e Desenvolvimento Web**, buscando transformar o que aprendo em projetos práticos e úteis.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tecnologias
+
+### 🐍 Python & Dados
+
+* Python
+* NumPy
+* Pandas
+* Flask
+* PyAutoGUI
+* JSON
+
+### 🌐 Desenvolvimento Web
+
+* HTML
+* CSS
+* JavaScript
+
+### 🗄️ Banco de Dados
+
+* SQLite
+* MySQL
+
+### 🛠️ Ferramentas
+
+* Git
+* GitHub
+* Linux / OS
+
+## 📚 Atualmente estudando
+
+*  Python avançado
+*  Desenvolvimento Web
+*  Ciência de Dados
+*  Bancos de dados
+*  Automação
+
+## Objetivo
+
+Continuar evoluindo como desenvolvedor, criar projetos cada vez mais completos e adquirir experiência profissional na área de tecnologia.
+
+---
+
+**Sempre aprendendo, sempre construindo.**
