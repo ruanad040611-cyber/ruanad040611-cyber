@@ -12,7 +12,6 @@ Atualmente estou focado em **Python e Desenvolvimento Web**, buscando transforma
 * NumPy
 * Pandas
 * Flask
-* PyAutoGUI
 * JSON
 
 ### 🌐 Desenvolvimento Web
