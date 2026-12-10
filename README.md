@@ -1,19 +1,15 @@
 
 <div align="center">
 
-# 👨‍💻 Ruan Almeida Duarte
+# ```print("Ruan Almeida Duarte")```
 
-### `Desenvolvedor em Formação | Python Developer | Web Developer`
-
-🚀 Transformando conhecimento em código e ideias em projetos.
-
-![Profile Views](https://komarev.com/ghpvc/?username=SEU_USUARIO&color=blueviolet&style=for-the-badge)
+### `Desenvolvedor em Formação | Python Developer | Data Science`
 
 </div>
 
 ---
 
-## 🧑‍💻 Sobre mim
+##  Sobre mim
 
 Olá! Sou **Ruan Almeida Duarte**, desenvolvedor em formação e apaixonado por tecnologia, programação e inovação.
 
@@ -28,7 +24,7 @@ Atualmente, estou focado em **Python, Desenvolvimento Web e Ciência de Dados**,
 
 ---
 
-## 🚀 Tecnologias & Ferramentas
+##  Tecnologias & Ferramentas
 
 ### 🐍 Python & Dados
 
@@ -37,6 +33,9 @@ Atualmente, estou focado em **Python, Desenvolvimento Web e Ciência de Dados**,
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
 ![JSON](https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=matplotlib&logoColor=white)
 
 ### 🌐 Desenvolvimento Web
 
@@ -54,6 +53,7 @@ Atualmente, estou focado em **Python, Desenvolvimento Web e Ciência de Dados**,
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
@@ -84,23 +84,10 @@ for topic, status in learning.items():
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=tokyonight"/>
-
-</div>
-
 ---
 
 <div align="center">
 
-### 💡 "Sempre aprendendo, sempre construindo."
-
-**Obrigado por visitar meu perfil!** 🚀
-
+### "Sempre aprendendo, sempre construindo."
 </div>
 
