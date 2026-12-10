@@ -62,14 +62,10 @@ Atualmente, estou focado em **Python, Desenvolvimento Web e Ciência de Dados**,
 ```python
 learning = {
     "Python": "Avançado",
-    "Web Development": "Em evolução",
     "Data Science": "Estudando",
     "Databases": "Em evolução",
     "Automation": "Explorando"
 }
-
-for topic, status in learning.items():
-    print(f"{topic}: {status}")
 ```
 
 ---
