@@ -13,7 +13,7 @@
 
 Olá! Sou **Ruan Almeida Duarte**, desenvolvedor em formação e apaixonado por tecnologia, programação e inovação.
 
-Atualmente, estou focado em **Python, Desenvolvimento Web e Ciência de Dados**, sempre buscando transformar meus estudos em projetos práticos e soluções úteis.
+Atualmente, estou focado em **Python, Machine-learn e Ciência de Dados**, sempre buscando transformar meus estudos em projetos práticos e soluções úteis.
 
 - 🐍 Estudando Python e suas aplicações.
 - 🌐 Desenvolvendo minhas habilidades em Web.
